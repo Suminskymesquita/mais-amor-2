@@ -1,0 +1,5 @@
+# Banda Mais Amor Por Favor
+User-agent: *
+Allow: /
+
+Sitemap: https://www.bandamaisamor.com.br/sitemap.xml
